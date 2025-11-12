@@ -1,4 +1,3 @@
-import "./App.css";
 import {
   Ban,
   CheckCheck,
